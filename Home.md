@@ -1,5 +1,5 @@
 ## Aim : 
-Aim of the project is to spread the ancient Tamil literature called "Kurunthogai". 
+Spread the ancient Tamil literature called "Kurunthogai". 
 
 ## Activity : 
 Tweet one poem from the literature "Kurunthogai" on a daily basis.
