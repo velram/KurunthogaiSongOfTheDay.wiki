@@ -1,8 +1,10 @@
-Aim : Aim of the project is to spread the ancient Tamil literature called "Kurunthogai". 
+## Aim : 
+Aim of the project is to spread the ancient Tamil literature called "Kurunthogai". 
 
-Activity : Tweet one poem from the literature "Kurunthogai" on a daily basis.
+## Activity : 
+Tweet one poem from the literature "Kurunthogai" on a daily basis.
 
-About Kurunthogai : 
+## About Kurunthogai : 
 
 * Kurunthogai is an ancient Tamil literature categorised under the "Changam (Sangam) literature". 
 * It describes various human emotions beautifully, especially "love".
